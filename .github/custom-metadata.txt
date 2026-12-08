@@ -1,11 +1,11 @@
 name: { Arglax }
-version: { v3.7.6 }
-version-name: { 30-10-2026 }
+version: { v3.8.0a }
+version-name: { 08-12-2026 }
 sections: { "Stable Configs": "Stable Configs", "Performance Configs": "Performance Configs", "High-Visual Configs": "[V3.x] Working Configs", "High-Visual Config", "Community Configs": "Community Configs" }
 subsec: { }
 notes: {
-[b][green]Updated DeviceProfiles.ini[/green][/b]
-- If frame gen still does not appear for you, delete the DeviceProfiles.ini only.
+[b][green]Updated Stable Mid-End[/green][/b]
+- Turn off r.Mobile.LandscapeSSR by setting it to 0 if you need perf over visuals.
 
 [gold]Section Guide:[/gold]
 - [green]Stable Configs:[/green] A/B/C Tiers by Device Chipset/RAM
@@ -19,6 +19,7 @@ notes: {
 3. Report crashes in Discord or Submit an Issue on GitHub.  
 4. In theory, you can use any config. So choose the one that suits you the best.
 5. You can send your feedback through the mobile config patcher app, or Discord.
+6. Configs will be updated this week.
 
 [gold][/gold]
 }
