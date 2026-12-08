@@ -1,6 +1,6 @@
 <div align="center">
-  <img src="https://img.shields.io/badge/Updated-OCT_17-blue?style=plastic&logo=github&logoColor=white" />
-  <img src="https://img.shields.io/badge/🎯_Target_Version-3.7-green?style=plastic" />
+  <img src="https://img.shields.io/badge/Updated-DEC_8-blue?style=plastic&logo=github&logoColor=white" />
+  <img src="https://img.shields.io/badge/🎯_Target_Version-3.8-green?style=plastic" />
   <img src="https://img.shields.io/badge/Support-Vulkan_&_OpenGL-orange?style=plastic&logo=cog&logoColor=white" />
 </div>
 
@@ -16,8 +16,9 @@
 
 ---
 
-# 📢 Announcements — October 25, 2026  
-With the new release of the final version of the [Mobile Config Patcher (v2.1.0)](https://github.com/Arglax/WuWa-Mobile-Config-Patcher/releases/tag/v2.1.0), you may now play at a resized resolution for an FPS boost + less heating combination. I recommend running at these scales:
+# 📢 Announcements — DEC 8, 2026    
+1. I will be updating the configs this week since I have time again.  
+2. (Oct17) With the release of the final version of the [Mobile Config Patcher (v2.1.3)](https://github.com/Arglax/WuWa-Mobile-Config-Patcher/releases/tag/v2.1.3), you may now play at a resized resolution for an FPS boost + less heating combination. I recommend running at these scales:
 
 | Scale | Use Case |
 | :--- | :--- |
