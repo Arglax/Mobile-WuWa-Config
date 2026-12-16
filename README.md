@@ -32,7 +32,7 @@
   
 ^ With these scalings, even a low-tier mobile unit ***may*** run heavier config presets.
 
-✅ All configs are updated for **Version 3.7** and may be further optimized throughout the version.
+✅ All configs are updated for **Version 3.8** and may be further optimized throughout the version.
 ---
 > [!NOTE]
 > ***If KuroGames requests to take down this tool, it will be taken down.***  
