@@ -14,7 +14,7 @@ from pathlib import Path
 from urllib.parse import quote
 
 REPO_ROOT = Path(__file__).resolve().parents[2]  # .github/scripts/ -> repo root
-CONFIG_DIR_NAME = "[V3.x] Working Configs"
+CONFIG_DIR_NAME = "[V4.x] Working Configs"
 FORBIDDEN_LIST_PATH = REPO_ROOT / ".github" / "forbidden_cvars.txt"
 TARGET_FILENAMES = {"engine.ini", "deviceprofiles.ini"}
 GITHUB_REPO = "Arglax/Mobile-WuWa-Config"
@@ -327,7 +327,7 @@ def main() -> int:
 
     any_changes = False
     
-    # Changed: Explicitly restricted to only scan the V3.x Working Configs directory
+    # Changed: Explicitly restricted to only scan the V4.x Working Configs directory
     config_dir = REPO_ROOT / CONFIG_DIR_NAME
     if not config_dir.exists():
         print(f'Config folder "{CONFIG_DIR_NAME}" not found — skipping.')

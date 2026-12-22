@@ -1,4 +1,4 @@
-# Configs updated for Wuthering Waves v3.7 (6th revision)
+# Configs updated for Wuthering Waves v4.0
 >[!NOTE]
 > DeviceProfiles.ini updated so people retain frame gen.
 > If frame gen does not appear for you, just delete the DeviceProfiles.ini

@@ -52,7 +52,7 @@ def main() -> int:
     forbidden = load_forbidden_cvars(FORBIDDEN_LIST_PATH)
 
     any_changes = False
-    for dir_name in ["[V3.x] Working Configs", "Community Configs"]:
+    for dir_name in ["[V4.x] Working Configs", "Community Configs"]:
         config_dir = REPO_ROOT / dir_name
         if not config_dir.exists():
             print(f'Config folder "{dir_name}" not found — skipping.')

@@ -1,7 +1,7 @@
 name: { Arglax }
-version: { v3.8.0 }
+version: { v4.0.0 }
 version-name: { 16-12-2026 }
-sections: { "Stable Configs": "Stable Configs", "Performance Configs": "Performance Configs", "High-Visual Configs": "[V3.x] Working Configs", "High-Visual Config", "Community Configs": "Community Configs" }
+sections: { "Stable Configs": "Stable Configs", "Performance Configs": "Performance Configs", "High-Visual Configs": "[V4.x] Working Configs", "High-Visual Config", "Community Configs": "Community Configs" }
 subsec: { }
 notes: {
 [b][green]Updated Configs with Core Affinity[/green][/b]

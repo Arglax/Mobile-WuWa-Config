@@ -4,12 +4,12 @@ on:
   push:
     branches: [main]
     paths:
-      - "\\[V3.x\\] Working Configs/**"
+      - "\\[V4.x\\] Working Configs/**"
       - ".github/forbidden_cvars.txt"
       - ".github/scripts/update_configs.py"
   pull_request:
     paths:
-      - "\\[V3.x\\] Working Configs/**"
+      - "\\[V4.x\\] Working Configs/**"
       - ".github/forbidden_cvars.txt"
   workflow_dispatch:
 
@@ -50,7 +50,7 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           
           # 1. Stage only the intended directory
-          git add "[V3.x] Working Configs"
+          git add "[V4.x] Working Configs"
           
           # 2. Revert any accidental unstaged changes elsewhere (safety net)
           git checkout -- .

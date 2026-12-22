@@ -3,13 +3,13 @@ on:
   workflow_dispatch:
     inputs:
       tag:
-        description: "Release tag (e.g. v3-7)"
+        description: "Release tag (e.g. v4-0)"
         required: true
-        default: "v3-7-x"
+        default: "v4-0-x"
       title:
         description: "Release title"
         required: true
-        default: "Version 3.7.x — Updated Configs"
+        default: "Version 4.0.x — Updated Configs"
 
 jobs:
   release:
@@ -21,7 +21,7 @@ jobs:
 
       - name: Build release zip
         run: |
-          zip -r "Mobile-WuWa-Config-${{ inputs.tag }}.zip" "[V3.x] Working Configs" "Community Configs" -x "*.DS_Store"
+          zip -r "Mobile-WuWa-Config-${{ inputs.tag }}.zip" "[V4.x] Working Configs" "Community Configs" -x "*.DS_Store"
           zip -j "Mobile-WuWa-Config-${{ inputs.tag }}.zip" ".github/custom-metadata.txt"
           echo "=== Zip contents ==="
           unzip -l "Mobile-WuWa-Config-${{ inputs.tag }}.zip"
