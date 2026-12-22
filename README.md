@@ -12,7 +12,7 @@
 
 </div>
 
-**Mobile WuWa Config** is a set of configs to help you improve your game's visual graphics, stability, or performance. There are numerous guides below to help you get started. For further help, join the <a href="https://discord.gg/renjxYBEZM"><img src="https://img.shields.io/badge/Discord-7289DA?logo=discord&logoColor=white&style=plastic" height="40"></a>
+**Mobile WuWa Config** is a set of free Android configs for **Wuthering Waves (WuWa) Version 4.0**. They help you get better graphics, more stable gameplay or higher FPS on Snapdragon and MediaTek phones. There are numerous guides below to help you get started. For further help, join the <a href="https://discord.gg/renjxYBEZM"><img src="https://img.shields.io/badge/Discord-7289DA?logo=discord&logoColor=white&style=plastic" height="40"></a>
 
 ---
 
@@ -280,13 +280,20 @@ Big thanks to everyone who contributed through testing, feedback, and sharing kn
 <details>
 <summary>🔎 Tags (for search/SEO purposes)</summary>
 
-`Wuthering Waves config` `WuWa graphics optimization` `Android ini mod`
-`Vulkan shader cache` `increase WuWa FPS` `WuWa Engine.ini tweak`
-`DeviceProfiles.ini tutorial` `WuWa config Poco X6 Pro` `WuWa lag fix Android`
-`Mobile gaming performance` `Arglax WuWa` `wuwa config android` `wuwa config`
-`arglax` `wuwa` `config` `tweak wuwa` `wuwa configs` `mobile wuwa config`
-`mobile configs wuwa` `wuthering waves optimization` `fps boost wuwa`
-`unreal engine 4.27 config` `android fps boost` `dimensity 8300 optimization`
-`arglax tweaks` `wuwa optimization guide` `vulkan optimization` `low-end optimization wuwa` `client log decryptor` `log decryption`
+Wuthering Waves (WuWa) mobile configs for Android: `Engine.ini` and `DeviceProfiles.ini` files for better FPS, less lag and heating, or higher graphics on Snapdragon and MediaTek phones.
+
+**General:** `Wuthering Waves config` `WuWa graphics optimization` `Android ini mod` `Vulkan shader cache` `increase WuWa FPS` `WuWa Engine.ini tweak` `DeviceProfiles.ini tutorial` `WuWa config Poco X6 Pro` `WuWa lag fix Android` `Mobile gaming performance` `Arglax WuWa` `wuwa config android` `wuwa config` `arglax` `wuwa` `config` `tweak wuwa` `wuwa configs` `mobile wuwa config` `mobile configs wuwa` `wuthering waves optimization` `fps boost wuwa` `unreal engine 4.27 config` `android fps boost` `dimensity 8300 optimization` `arglax tweaks` `wuwa optimization guide` `vulkan optimization` `low-end optimization wuwa` `client log decryptor` `log decryption`
+
+**Wuthering Waves 4.0:** `wuwa 4.0 config` `wuthering waves 4.0 config` `wuthering waves 4.0 android config` `wuwa 4.0 mobile config` `wuwa 4.0 engine.ini` `wuwa 4.0 deviceprofiles.ini` `wuwa 4.0 settings` `wuthering waves mobile config` `wuthering waves android config` `wuwa config download`
+
+**FPS, lag and heating:** `wuwa fps boost android` `wuthering waves fps fix mobile` `wuwa stutter fix` `wuwa lag fix mobile` `wuwa overheating fix` `wuthering waves low end phone` `wuwa 8gb ram config` `wuwa potato config` `wuwa performance config` `wuwa best settings android` `wuwa frame generation android`
+
+**Graphics:** `wuwa high graphics config` `wuwa ultra graphics mobile` `wuthering waves high visual config` `wuwa graphics settings android` `wuwa resolution scale` `wuwa game resizer` `wuwa black screen flickering fix`
+
+**Phones and chips:** `wuwa config snapdragon` `wuwa config snapdragon 8 gen 3` `wuwa config snapdragon 8 elite` `wuwa config mediatek` `wuwa config dimensity 8300` `wuwa config dimensity 9300` `wuwa config mali` `wuwa config adreno` `wuwa config poco` `wuwa config xiaomi` `wuwa config samsung`
+
+**Tools:** `wuwa config patcher` `wuwa mobile config patcher` `wuthering waves config patcher apk` `wuwa shizuku` `wuwa client.log decryptor` `wuwa forbidden cvars` `wuwa cvars list` `unreal engine 4 android cvars` `how to apply wuwa config android` `wuwa config no root`
+
+**Other languages:** `鸣潮 4.0 画质配置` `鸣潮 安卓 优化` `鳴潮 4.0 畫質設定` `鳴潮 スマホ 軽量化` `명조 모바일 설정` `명조 최적화` `config wuwa android` `cấu hình wuwa android`
 
 </details>

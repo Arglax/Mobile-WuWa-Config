@@ -10,6 +10,14 @@ on:
         description: "Release title"
         required: true
         default: "Version 4.0.x — Updated Configs"
+      notify_title:
+        description: "Phone notification title ({version} is filled in from the tag)"
+        required: true
+        default: "WuWa {version} Configs are underway"
+      notify_body:
+        description: "Phone notification message"
+        required: true
+        default: "GitHub is reorganized. Expected {version} configs by next week."
 
 jobs:
   release:
@@ -45,5 +53,7 @@ jobs:
       - name: Send FCM notification
         env:
           FCM_SERVICE_ACCOUNT_JSON: ${{ secrets.FCM_SERVICE_ACCOUNT_JSON }}
+          NOTIFY_TITLE: ${{ inputs.notify_title }}
+          NOTIFY_BODY: ${{ inputs.notify_body }}
         # Notice we use inputs.tag here instead of github.event.release.tag_name
         run: python .github/scripts/send_fcm.py "${{ inputs.tag }}"
