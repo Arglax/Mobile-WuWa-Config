@@ -1,40 +1,49 @@
-# Configs updated for Wuthering Waves v3.7 (6th revision)
->[!NOTE]
-> DeviceProfiles.ini updated so people retain frame gen.
-> If frame gen does not appear for you, just delete the DeviceProfiles.ini
-> Stable Config C's setup will **Always** enforce SD graphics. To bypass this, remove the `DeviceProfiles.ini` file and the `dp.Override` in the engine.ini.
+# Configs for Wuthering Waves Version 4.0
 
-## High Visuals Configs
+> [!IMPORTANT]
+> **Snapdragon or MediaTek?** Each uses a different profile name. The notes inside the config files show which one to use and where to change it.
 
-| Config | Description | Recomm. RAM +
-|---|---|---|
-| HighVisual | High quality characters and textures, balanced performance | 16GB|
-| Z_Experimental | Alternative to HighVisual if you experience issues | 12GB|
-| Community Configs - Mythos Overdrive | Custom High-visual config| 16GB |
+> [!NOTE]
+> **Stable C always uses SD graphics.** To turn that off, delete its `DeviceProfiles.ini` and remove the `dp.Override` line in `Engine.ini`.
 
 ## Stable Configs
 
-| Config | Target Device | Recomm. RAM | Pack |
+| Config | Best for | RAM | Resource pack |
 |---|---|---|---|
-| Stable_A | High-end devices| 12GB | HD* ,SD |
-| Stable_B | Mid-end devices | 12GB | HD*, SD* |
-| Stable_C | Low-end devices | 8GB | SD* |
-> '*' is the recommended pack to use
+| Stable A | High-end phones | 12GB | HD (recommended) or SD |
+| Stable B | Mid-range phones | 12GB | HD or SD |
+| Stable C | Low-end phones | 8GB | SD |
+
+> [!TIP]
+> Use the SD pack if your phone has 8GB RAM or an AnTuTu score below 1.2 million.
 
 ## Performance Configs
 
-| Config | Description | Recomm. RAM |
+| Config | What you get | RAM |
 |---|---|---|
-| Config_1 | High quality characters and textures, no shadows, no/minimal reflections | 8GB |
-| Config_2 | Minimal config (near-vanilla), high TAA | 12 GB |
-| Potato Config | For low-end phones struggling to play WuWa | ~8GB |
-| Community Configs - Kudoupulse Low End Config| For Low end units | <8GB | 
+| Config_1 | Sharp characters, no shadows, little to no reflections | 8GB |
+| Config_2 | Close to the default look, with smoother edges | 12GB |
+| Potato Config | For phones that struggle to run the game | Around 8GB |
 
-Credits to everyone in the README.md, in the config servers and to the reddit community.  
+## High-Visual Configs
 
-🙏 Thanks to everyone who tested and reported issues.
+| Config | What you get | RAM |
+|---|---|---|
+| High-Visual | High quality characters and textures | 16GB |
+| Z_Experimental | Try this if High-Visual gives you problems | 12GB |
 
-Final Notes:
-> Use SD if you're on 8GB RAM or AnTuTu Score is less than 1.2 million.
-> Also found out that if you have a really low device score and dp override to a weak chipset, SD is forced upon you (well they said this anyways so you might actually get an HD pack if you dp override to a stronger unit)
-> All configs are working at least for Poco X6 Pro (MD8300) so please tag me in Discord if anything is broken so I can fix it this weekend.
+## Community Configs
+
+| Config | Best for | RAM | Remarks |
+|---|---|---|---|
+| Siesta | Mid-range MediaTek phones | 8GB | Outdated |
+| Kodoupulse LowEnd | Low-end phones. May crash on 8GB or less | 8GB to 12GB | Outdated |
+
+> [!WARNING]
+> Community configs are not updated for Version 4.0 yet, so they may not work properly.
+>
+> **Mythos Overdrive** was dropped from the package because it has not been updated for a long time. You can still find it in the [Old Configs](https://github.com/Arglax/Mobile-WuWa-Config/tree/v4-0-0a/misc/Old%20Configs/Mythos%20Overdrive%20Config) folder.
+
+---
+
+🙏 Thanks to everyone who tested, reported issues and shared configs. Full credits are in the README.

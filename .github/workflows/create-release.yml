@@ -3,13 +3,21 @@ on:
   workflow_dispatch:
     inputs:
       tag:
-        description: "Release tag (e.g. v3-7)"
+        description: "Release tag (e.g. v4-0)"
         required: true
-        default: "v3-7-x"
+        default: "v4-0-x"
       title:
         description: "Release title"
         required: true
-        default: "Version 3.7.x — Updated Configs"
+        default: "Version 4.0.x — Updated Configs"
+      notify_title:
+        description: "Phone notification title ({version} is filled in from the tag)"
+        required: true
+        default: "WuWa {version} Configs are underway"
+      notify_body:
+        description: "Phone notification message"
+        required: true
+        default: "GitHub is reorganized. Expected {version} configs by next week."
 
 jobs:
   release:
@@ -21,7 +29,7 @@ jobs:
 
       - name: Build release zip
         run: |
-          zip -r "Mobile-WuWa-Config-${{ inputs.tag }}.zip" "[V3.x] Working Configs" "Community Configs" -x "*.DS_Store"
+          zip -r "Mobile-WuWa-Config-${{ inputs.tag }}.zip" "[V4.x] Working Configs" "Community Configs" -x "*.DS_Store"
           zip -j "Mobile-WuWa-Config-${{ inputs.tag }}.zip" ".github/custom-metadata.txt"
           echo "=== Zip contents ==="
           unzip -l "Mobile-WuWa-Config-${{ inputs.tag }}.zip"
@@ -45,5 +53,7 @@ jobs:
       - name: Send FCM notification
         env:
           FCM_SERVICE_ACCOUNT_JSON: ${{ secrets.FCM_SERVICE_ACCOUNT_JSON }}
+          NOTIFY_TITLE: ${{ inputs.notify_title }}
+          NOTIFY_BODY: ${{ inputs.notify_body }}
         # Notice we use inputs.tag here instead of github.event.release.tag_name
         run: python .github/scripts/send_fcm.py "${{ inputs.tag }}"

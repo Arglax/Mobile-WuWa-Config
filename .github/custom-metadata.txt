@@ -1,26 +1,22 @@
 name: { Arglax }
-version: { v3.8.0 }
-version-name: { 16-12-2026 }
-sections: { "Stable Configs": "Stable Configs", "Performance Configs": "Performance Configs", "High-Visual Configs": "[V3.x] Working Configs", "High-Visual Config", "Community Configs": "Community Configs" }
+version: { v4.0.0a }
+version-name: { 23-12-2026 }
+sections: { "Stable Configs": "Stable Configs", "Performance Configs": "Performance Configs", "High-Visual Configs": "[V4.x] Working Configs", "High-Visual Config", "Community Configs": "Community Configs", "Siesta Config", "Universal Config", "With Vulkan Toggle-Switch ingame settings" }
 subsec: { }
 notes: {
-[b][green]Updated Configs with Core Affinity[/green][/b]
-- Turn off r.Mobile.LandscapeSSR by setting it to 0 if you need perf over visuals.
-- No core affinity setting for LowEnd
-- Fixed DevProf
+[green]Configs for Version 4.0[/green]
+- Snapdragon and MediaTek phones use different profiles. Open the config files to see which name to use.
+- Puddle reflections are on in High-Visual and Z_Experimental. For more FPS, set r.Mobile.EnableLandscapeSSR to 0.
+- Mythos Overdrive was dropped because it has not been updated for a long time.
 
-[gold]Section Guide:[/gold]
-- [green]Stable Configs:[/green] A/B/C Tiers by Device Chipset/RAM
-- [orange]Performance Configs:[/orange] Performance-Focused
-- [red]High-Visual Configs:[/red] Visuals-Focused
-- [white]Community Configs:[/white] contributed by the community
+[gold]Which one should I pick?[/gold]
+- [green]Stable:[/green] A for high-end, B for mid-range, C for low-end phones
+- [orange]Performance:[/orange] more FPS, simpler graphics
+- [red]High-Visual:[/red] best graphics, for flagship phones
+- [white]Community:[/white] made by other players, not updated for 4.0 yet
 
-[green]Final Notes:[/green]
-1. [b]Use SD resources if your AnTuTu Score is below 1.2M .[/b]
-2. [b]LandscapeSSR (puddle reflections) is back on Z_Experimental[/b]
-3. Report crashes in Discord or Submit an Issue on GitHub.  
-4. In theory, you can use any config. So choose the one that suits you the best.
-5. You can send your feedback through the mobile config patcher app, or Discord.
-
-[gold][/gold]
+[green]Good to know:[/green]
+1. [b]Use SD resources if your AnTuTu score is below 1.2M.[/b]
+2. You can try any config. Keep the one that runs best on your phone.
+3. Found a crash or have feedback? Tell us on Discord, GitHub or in the patcher app.
 }

@@ -1,6 +1,6 @@
 <div align="center">
-  <img src="https://img.shields.io/badge/Updated-DEC_16-blue?style=plastic&logo=github&logoColor=white" />
-  <img src="https://img.shields.io/badge/🎯_Target_Version-3.8-green?style=plastic" />
+  <img src="https://img.shields.io/badge/Updated-DEC_23-blue?style=plastic&logo=github&logoColor=white" />
+  <img src="https://img.shields.io/badge/🎯_Target_Version-4.0-green?style=plastic" />
   <img src="https://img.shields.io/badge/Support-Vulkan_&_OpenGL-orange?style=plastic&logo=cog&logoColor=white" />
 </div>
 
@@ -12,28 +12,32 @@
 
 </div>
 
-**Mobile WuWa Config** is a set of configs to help you improve your game's visual graphics, stability, or performance. There are numerous guides below to help you get started. For further help, join the <a href="https://discord.gg/renjxYBEZM"><img src="https://img.shields.io/badge/Discord-7289DA?logo=discord&logoColor=white&style=plastic" height="40"></a>
+**Mobile WuWa Config** is a set of free Android configs for **Wuthering Waves (WuWa) Version 4.0**. They help you get better graphics, more stable gameplay or higher FPS on Snapdragon and MediaTek phones. There are numerous guides below to help you get started. For further help, join the <a href="https://discord.gg/renjxYBEZM"><img src="https://img.shields.io/badge/Discord-7289DA?logo=discord&logoColor=white&style=plastic" height="40"></a>
 
 ---
 
-# 📢 Announcements — DEC 12, 2026    
-1. Updated Configs. 
-2. (Oct17) With the release of the final version of the [Mobile Config Patcher (Latest)](https://github.com/Arglax/WuWa-Mobile-Config-Patcher/releases/latest), you may now play at a resized resolution for an FPS boost + less heating combination. I recommend running at these scales:
+# 📢 Announcements — DEC 23, 2026
+1. **Configs are working for Version 4.0.** Some changes to the `DeviceProfiles.ini` files and small tweaks to the `Engine.ini` files will be applied in future updates.
+2. **New here?** Use the [Mobile Config Patcher (Latest)](https://github.com/Arglax/WuWa-Mobile-Config-Patcher/releases/latest). It's an Android app that applies the configs for you, so you don't have to do it the manual (hard) way.
 
-| Scale | Use Case |
+### 📐 Run the game at a lower resolution
+
+The app also has a **Game Resizer**. It makes the game run at a lower resolution, which gives you more FPS and less heating. Only the game changes, not the rest of your phone.
+
+| Scale | What to expect |
 | :--- | :--- |
-| **`> 1.0`** | Better-best crisp visuals. Would greatly affect performance |
-| **`1.0`** | This is your normal scale |
-| **`0.9`** | A bit of downscale, OK perf, nice visuals |
-| **`0.8`** | OK perf, OK visuals |
-| **`0.6 - 0.75`** | Sweet spot for performance and visuals (can get slightly jaggedy/blurry) |
-| **`0.4 - 0.55`** | Aiming for performance, visuals may be bad |
-| **`< 0.4`** | Use if you're trolling or wanna play at microscopic subatomic parti-pixels |
-  
-^ With these scalings, even a low-tier mobile unit ***may*** run heavier config presets.
+| **`1.0`** | Default scale. This is how the game normally looks (shown as **Off** in the app) |
+| **`0.9`** | Still looks sharp, with a small FPS boost |
+| **`0.8`** | Slightly softer picture, better FPS |
+| **`0.6 - 0.75`** | Best balance of looks and FPS. Can look a little blurry or jagged |
+| **`0.3`** | The lowest the Config Patcher supports. Very blurry, and it may or may not give you better FPS |
 
-✅ All configs are updated for **Version 3.8** and may be further optimized throughout the version.
+With a lower scale, even a low-end phone ***may*** run the heavier configs. Restart the game after changing the scale.
+
+> The Game Resizer needs **Android 13 or newer**, plus Shizuku, AXManager or root. Not sure what those are? Follow the [Shizuku setup guide](https://arglax.github.io/WuWa-Mobile-Config-Patcher/pages/setup-shizuku.html).
+
 ---
+
 > [!NOTE]
 > ***If KuroGames requests to take down this tool, it will be taken down.***  
 > 🔔 Keep an eye on the [forbidden CVars list](#forbidden-cvars-list) at the bottom of this file
@@ -42,6 +46,7 @@
 
 ## 📖 Table of Contents
 
+- [Which Config Should I Use?](#-which-config-should-i-use)
 - [What's Inside](#-whats-inside)
 - [Tools & Utilities](#-tools--utilities)
 - [Device Compatibility](#-device-compatibility)
@@ -50,10 +55,27 @@
 - [Frequently Asked Questions (FAQ)](#-frequently-asked-questions-faq)
 - [Need Help?](#-need-help)
 - [Video Tutorials](#-video-tutorials)
-- [AI-Assisted Config Notes](#-ai-assisted-config-creation)
 - [Credits](#-credits)
 - [Forbidden CVars List](#forbidden-cvars-list)
 - [Disclaimer](#disclaimer)
+
+---
+
+## 🧭 Which Config Should I Use?
+
+Pick the one that matches your phone. Not sure? Check the [Config Selector Guide](%5BV4.x%5D%20Working%20Configs/README.md), which lists example phones.
+
+| Config | Best for |
+|---|---|
+| [Stable A](%5BV4.x%5D%20Working%20Configs/Stable%20Configs/A%20High-End) | High-end phones (Snapdragon 8 Gen 3, Dimensity 9000 and up) |
+| [Stable B](%5BV4.x%5D%20Working%20Configs/Stable%20Configs/B%20Mid-End) | Mid-range phones, such as the Poco X6 Pro |
+| [Stable C](%5BV4.x%5D%20Working%20Configs/Stable%20Configs/C%20Low-End) | Low-end phones |
+| [Performance Configs](%5BV4.x%5D%20Working%20Configs/Performance%20Configs) | More FPS, with simpler graphics |
+| [Potato Config](%5BV4.x%5D%20Working%20Configs/Performance%20Configs/Potato%20Config) | Phones that struggle to run the game |
+| [High-Visual Config](%5BV4.x%5D%20Working%20Configs/High-Visual%20Config) | Best graphics, for flagship phones |
+| [Community Configs](Community%20Configs) | Configs made by other players |
+
+If the game gets too hot or crashes, go one step lower.
 
 ---
 
@@ -107,7 +129,7 @@ You can also follow along with the video tutorial: https://youtu.be/bB6C8hp_dFQ
 ### ✅ Requirements
 
 - A **Windows PC or laptop**
-- A **USB / Lightning / Type-C cable**
+- A **USB cable** that fits your phone (USB Type-C, or Micro-USB on older phones)
 - Your **Android device**
 
 ### 🔧 Step-by-Step
@@ -199,7 +221,7 @@ Join the **Discord** community for support, updates, and discussions:
 > 💡 Tutorials **#1 and #4** above will help you update the DeviceProfile on your own, without waiting for a config creator to push an update.
 
 **Mobile Config Patcher**
-1. [Mobile Config Patcher v1.3 Showcase](https://youtu.be/NCYLjgMLzq0)
+1. [Mobile Config Patcher v1.9.0 Full App Tutorial](https://youtu.be/-__77wGs5hU)
 
 </details>
 
@@ -258,13 +280,20 @@ Big thanks to everyone who contributed through testing, feedback, and sharing kn
 <details>
 <summary>🔎 Tags (for search/SEO purposes)</summary>
 
-`Wuthering Waves config` `WuWa graphics optimization` `Android ini mod`
-`Vulkan shader cache` `increase WuWa FPS` `WuWa Engine.ini tweak`
-`DeviceProfiles.ini tutorial` `WuWa config Poco X6 Pro` `WuWa lag fix Android`
-`Mobile gaming performance` `Arglax WuWa` `wuwa config android` `wuwa config`
-`arglax` `wuwa` `config` `tweak wuwa` `wuwa configs` `mobile wuwa config`
-`mobile configs wuwa` `wuthering waves optimization` `fps boost wuwa`
-`unreal engine 4.27 config` `android fps boost` `dimensity 8300 optimization`
-`arglax tweaks` `wuwa optimization guide` `vulkan optimization` `low-end optimization wuwa` `client log decryptor` `log decryption`
+Wuthering Waves (WuWa) mobile configs for Android: `Engine.ini` and `DeviceProfiles.ini` files for better FPS, less lag and heating, or higher graphics on Snapdragon and MediaTek phones.
+
+**General:** `Wuthering Waves config` `WuWa graphics optimization` `Android ini mod` `Vulkan shader cache` `increase WuWa FPS` `WuWa Engine.ini tweak` `DeviceProfiles.ini tutorial` `WuWa config Poco X6 Pro` `WuWa lag fix Android` `Mobile gaming performance` `Arglax WuWa` `wuwa config android` `wuwa config` `arglax` `wuwa` `config` `tweak wuwa` `wuwa configs` `mobile wuwa config` `mobile configs wuwa` `wuthering waves optimization` `fps boost wuwa` `unreal engine 4.27 config` `android fps boost` `dimensity 8300 optimization` `arglax tweaks` `wuwa optimization guide` `vulkan optimization` `low-end optimization wuwa` `client log decryptor` `log decryption`
+
+**Wuthering Waves 4.0:** `wuwa 4.0 config` `wuthering waves 4.0 config` `wuthering waves 4.0 android config` `wuwa 4.0 mobile config` `wuwa 4.0 engine.ini` `wuwa 4.0 deviceprofiles.ini` `wuwa 4.0 settings` `wuthering waves mobile config` `wuthering waves android config` `wuwa config download`
+
+**FPS, lag and heating:** `wuwa fps boost android` `wuthering waves fps fix mobile` `wuwa stutter fix` `wuwa lag fix mobile` `wuwa overheating fix` `wuthering waves low end phone` `wuwa 8gb ram config` `wuwa potato config` `wuwa performance config` `wuwa best settings android` `wuwa frame generation android`
+
+**Graphics:** `wuwa high graphics config` `wuwa ultra graphics mobile` `wuthering waves high visual config` `wuwa graphics settings android` `wuwa resolution scale` `wuwa game resizer` `wuwa black screen flickering fix`
+
+**Phones and chips:** `wuwa config snapdragon` `wuwa config snapdragon 8 gen 3` `wuwa config snapdragon 8 elite` `wuwa config mediatek` `wuwa config dimensity 8300` `wuwa config dimensity 9300` `wuwa config mali` `wuwa config adreno` `wuwa config poco` `wuwa config xiaomi` `wuwa config samsung`
+
+**Tools:** `wuwa config patcher` `wuwa mobile config patcher` `wuthering waves config patcher apk` `wuwa shizuku` `wuwa client.log decryptor` `wuwa forbidden cvars` `wuwa cvars list` `unreal engine 4 android cvars` `how to apply wuwa config android` `wuwa config no root`
+
+**Other languages:** `鸣潮 4.0 画质配置` `鸣潮 安卓 优化` `鳴潮 4.0 畫質設定` `鳴潮 スマホ 軽量化` `명조 모바일 설정` `명조 최적화` `config wuwa android` `cấu hình wuwa android`
 
 </details>
