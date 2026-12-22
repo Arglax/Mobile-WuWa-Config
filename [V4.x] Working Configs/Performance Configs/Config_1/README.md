@@ -55,7 +55,7 @@ Yapping aside, here are some of the CVars you may consider tweaking on your end.
 
 **Sample code:**
 ```ini
-DeviceScore=6969
+DeviceScore=69696
 ```
 
 As per Zakro, a value of **150000** will remove the bars entirely (insert lauf emoji here)
