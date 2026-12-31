@@ -325,9 +325,11 @@ Big thanks to everyone who contributed through testing, feedback, and sharing kn
 <details>
 <summary>🔎 Tags (for search/SEO purposes)</summary>
 
-Wuthering Waves (WuWa) mobile configs for Android: `Engine.ini` and `DeviceProfiles.ini` files for better FPS, less lag and heating, or higher graphics on Snapdragon and MediaTek phones.
+Wuthering Waves (WuWa) mobile configs for Android: `Engine.ini` and `DeviceProfiles.ini` files for better FPS, less lag and heating, or higher graphics on Snapdragon and MediaTek phones, kept up to date in 2027.
 
 **General:** `Wuthering Waves config` `WuWa graphics optimization` `Android ini mod` `Vulkan shader cache` `increase WuWa FPS` `WuWa Engine.ini tweak` `DeviceProfiles.ini tutorial` `WuWa config Poco X6 Pro` `WuWa lag fix Android` `Mobile gaming performance` `Arglax WuWa` `wuwa config android` `wuwa config` `arglax` `wuwa` `config` `tweak wuwa` `wuwa configs` `mobile wuwa config` `mobile configs wuwa` `wuthering waves optimization` `fps boost wuwa` `unreal engine 4.27 config` `android fps boost` `dimensity 8300 optimization` `arglax tweaks` `wuwa optimization guide` `vulkan optimization` `low-end optimization wuwa` `client log decryptor` `log decryption`
+
+**2027:** `wuwa config 2027` `wuthering waves config 2027` `wuwa mobile config 2027` `wuwa android config 2027` `wuthering waves android config 2027` `best wuwa config 2027` `best wuthering waves config 2027` `latest wuwa config 2027` `wuwa config january 2027` `wuwa config download 2027` `wuwa engine.ini 2027` `wuwa deviceprofiles.ini 2027` `wuwa fps boost 2027` `wuwa lag fix 2027` `wuwa stutter fix 2027` `wuwa low end config 2027` `wuwa potato config 2027` `wuwa high graphics config 2027` `wuwa best settings 2027` `wuwa render distance config 2027` `wuwa config snapdragon 2027` `wuwa config mediatek 2027` `wuwa config dimensity 2027` `wuwa config poco 2027` `wuwa config patcher 2027` `how to use wuwa config 2027` `鸣潮 画质配置 2027` `鳴潮 畫質設定 2027` `鳴潮 スマホ 設定 2027` `명조 모바일 설정 2027` `cấu hình wuwa 2027`
 
 **Wuthering Waves 4.0:** `wuwa 4.0 config` `wuthering waves 4.0 config` `wuthering waves 4.0 android config` `wuwa 4.0 mobile config` `wuwa 4.0 engine.ini` `wuwa 4.0 deviceprofiles.ini` `wuwa 4.0 settings` `wuthering waves mobile config` `wuthering waves android config` `wuwa config download`
 
