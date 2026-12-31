@@ -12,7 +12,7 @@
 > **Performance 1 may ask you to download the SD pack** if you have HD installed. To keep HD, delete its `DeviceProfiles.ini` and remove the `dp.Override` line in `Engine.ini`.
 
 > [!TIP]
-> **Want the world to load farther away?** Game version 4.0 cut the loading range. High-Visual raises it with `wp.Runtime.PlannedLoadingRangeScaleExtra=3`. It cost about 12 FPS on a Poco X6 Pro. If the game stutters in new areas, lower it to `1.5` or delete that line in `Engine.ini`. You can add the same line to other configs under `[SystemSettings]` if your phone has enough RAM. Thanks to Will.Of.D and Brandy for sharing it.
+> **Want the world to load farther away?** Game version 4.0 cut the loading range. High-Visual raises it with `wp.Runtime.PlannedLoadingRangeScaleExtra=3`. It cost about 12 FPS at Medium resolution on a Poco X6 Pro. If the game stutters in new areas, lower it to `1.5` or delete that line in `Engine.ini`. You can add the same line to other configs under `[SystemSettings]` if your phone has enough RAM. Thanks to Will.Of.D and Brandy for sharing it.
 
 > [!IMPORTANT]
 > **Snapdragon or MediaTek?** Each uses a different profile name. The notes inside the config files show which one to use and where to change it.
@@ -48,9 +48,19 @@
 
 ## How they look
 
+<details>
+<summary><b>Click to see the longer loading range</b></summary>
+<br>
+
 | Loading range as the game sets it | High-Visual with the longer range |
 |---|---|
 | <img src="https://raw.githubusercontent.com/Arglax/Mobile-WuWa-Config/main/.github/images/4.0.0b/range-before.jpg" alt="Bare far hills"> | <img src="https://raw.githubusercontent.com/Arglax/Mobile-WuWa-Config/main/.github/images/4.0.0b/range-after.jpg" alt="Grass on the far hills"> |
+
+</details>
+
+<details>
+<summary><b>Click to see how each config looks</b></summary>
+<br>
 
 | High-Visual | Stable A |
 |---|---|
@@ -62,7 +72,9 @@
 | **Potato** | |
 | <img src="https://raw.githubusercontent.com/Arglax/Mobile-WuWa-Config/main/.github/images/4.0.0b/potato.jpg" alt="Potato"> | |
 
-Same spot and same in-game time on a Poco X6 Pro. Stable C, both Performance configs and Potato were photographed with their `Engine.ini` only.
+Same spot and same in-game time on a Poco X6 Pro. High-Visual, Stable A and Stable B are at Ultra High resolution. Stable C, both Performance configs and Potato were photographed with their `Engine.ini` only, where the game does not go above Medium.
+
+</details>
 
 ## Community Configs
 
