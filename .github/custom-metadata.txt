@@ -1,13 +1,17 @@
 name: { Arglax }
-version: { v4.0.0a }
-version-name: { 23-12-2026 }
+version: { v4.0.0b }
+version-name: { 31-12-2026 }
 sections: { "Stable Configs": "Stable Configs", "Performance Configs": "Performance Configs", "High-Visual Configs": "[V4.x] Working Configs", "High-Visual Config", "Community Configs": "Community Configs", "Siesta Config", "Universal Config", "With Vulkan Toggle-Switch ingame settings" }
 subsec: { }
 notes: {
 [green]Configs for Version 4.0[/green]
+- All Stable, Performance and High-Visual configs were rebuilt for 4.0.
+- Stable B is new: sharper rocks, leaves and textures, with reflections on.
+- Stable A builds on B and keeps detail farther away. High-Visual goes further still.
+- Stable C is a lighter version of the new Stable B.
+- Performance 1 and Potato: no grass, no shadows, for more FPS. Performance 2 stays the heavier one.
+- The 4.0 game sets its own grass and world loading distance, so configs cannot change those right now.
 - Snapdragon and MediaTek phones use different profiles. Open the config files to see which name to use.
-- Puddle reflections are on in High-Visual and Z_Experimental. For more FPS, set r.Mobile.EnableLandscapeSSR to 0.
-- Mythos Overdrive was dropped because it has not been updated for a long time.
 
 [gold]Which one should I pick?[/gold]
 - [green]Stable:[/green] A for high-end, B for mid-range, C for low-end phones
