@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://img.shields.io/badge/Updated-DEC_23-blue?style=plastic&logo=github&logoColor=white" />
+  <img src="https://img.shields.io/badge/Updated-DEC_31-blue?style=plastic&logo=github&logoColor=white" />
   <img src="https://img.shields.io/badge/🎯_Target_Version-4.0-green?style=plastic" />
   <img src="https://img.shields.io/badge/Support-Vulkan_&_OpenGL-orange?style=plastic&logo=cog&logoColor=white" />
 </div>
@@ -16,8 +16,8 @@
 
 ---
 
-# 📢 Announcements — DEC 23, 2026
-1. **Configs are working for Version 4.0.** Some changes to the `DeviceProfiles.ini` files and small tweaks to the `Engine.ini` files will be applied in future updates.
+# 📢 Announcements — DEC 31, 2026
+1. **4.0.0b is out: all Stable, Performance and High-Visual configs were rebuilt for Version 4.0.** See [what's new](#-whats-new-in-400b).
 2. **New here?** Use the [Mobile Config Patcher (Latest)](https://github.com/Arglax/WuWa-Mobile-Config-Patcher/releases/latest). It's an Android app that applies the configs for you, so you don't have to do it the manual (hard) way.
 
 ### 📐 Run the game at a lower resolution
@@ -46,6 +46,7 @@ With a lower scale, even a low-end phone ***may*** run the heavier configs. Rest
 
 ## 📖 Table of Contents
 
+- [What's New in 4.0.0b](#-whats-new-in-400b)
 - [Which Config Should I Use?](#-which-config-should-i-use)
 - [What's Inside](#-whats-inside)
 - [Tools & Utilities](#-tools--utilities)
@@ -58,6 +59,44 @@ With a lower scale, even a low-end phone ***may*** run the heavier configs. Rest
 - [Credits](#-credits)
 - [Forbidden CVars List](#forbidden-cvars-list)
 - [Disclaimer](#disclaimer)
+
+---
+
+## 🆕 What's New in 4.0.0b
+
+- **Stable B is new:** sharper rocks, leaves and textures, with reflections on.
+- **Stable A** builds on B and keeps trees, plants and land detailed farther away.
+- **High-Visual** builds on A with the strongest detail settings, a longer loading range, and better reflections, light and skin.
+- **Stable C** is a lighter version of the new Stable B.
+- **Performance 1 and Potato** have no grass and no shadows, for more FPS. **Performance 2** stays the heavier one.
+
+> [!WARNING]
+> **Performance 1 may ask you to download the SD pack** if you have HD installed. To keep HD, delete its `DeviceProfiles.ini` and remove the `dp.Override` line in `Engine.ini`.
+
+> [!TIP]
+> **Want the world to load farther away?** Game version 4.0 cut the loading range. High-Visual raises it with `wp.Runtime.PlannedLoadingRangeScaleExtra=3`. It cost about 12 FPS on a Poco X6 Pro. If the game stutters in new areas, lower it to `1.5` or delete that line in `Engine.ini`. You can add the same line to other configs under `[SystemSettings]` if your phone has enough RAM. Thanks to Will.Of.D and Brandy for sharing it.
+
+| Loading range as the game sets it | High-Visual with the longer range |
+|---|---|
+| <img src=".github/images/4.0.0b/range-before.jpg" alt="Bare far hills"> | <img src=".github/images/4.0.0b/range-after.jpg" alt="Grass on the far hills"> |
+
+<details>
+<summary><b>Click to see how each config looks</b></summary>
+<br>
+
+| High-Visual | Stable A |
+|---|---|
+| <img src=".github/images/4.0.0b/high-visual.jpg" alt="High-Visual"> | <img src=".github/images/4.0.0b/stable-a.jpg" alt="Stable A"> |
+| **Stable B** | **Stable C** |
+| <img src=".github/images/4.0.0b/stable-b.jpg" alt="Stable B"> | <img src=".github/images/4.0.0b/stable-c.jpg" alt="Stable C"> |
+| **Performance 2** | **Performance 1** |
+| <img src=".github/images/4.0.0b/performance-2.jpg" alt="Performance 2"> | <img src=".github/images/4.0.0b/performance-1.jpg" alt="Performance 1"> |
+| **Potato** | |
+| <img src=".github/images/4.0.0b/potato.jpg" alt="Potato"> | |
+
+Same spot and same in-game time on a Poco X6 Pro. Stable C, both Performance configs and Potato were photographed with their `Engine.ini` only.
+
+</details>
 
 ---
 

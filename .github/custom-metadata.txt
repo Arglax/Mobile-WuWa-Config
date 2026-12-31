@@ -7,10 +7,11 @@ notes: {
 [green]Configs for Version 4.0[/green]
 - All Stable, Performance and High-Visual configs were rebuilt for 4.0.
 - Stable B is new: sharper rocks, leaves and textures, with reflections on.
-- Stable A builds on B and keeps detail farther away. High-Visual goes further still.
+- Stable A builds on B and keeps detail farther away. High-Visual goes further still, with a longer loading range.
 - Stable C is a lighter version of the new Stable B.
 - Performance 1 and Potato: no grass, no shadows, for more FPS. Performance 2 stays the heavier one.
-- The 4.0 game sets its own grass and world loading distance, so configs cannot change those right now.
+- High-Visual loads the world farther away. If it stutters, lower wp.Runtime.PlannedLoadingRangeScaleExtra in Engine.ini from 3 to 1.5.
+- Performance 1 may ask for the SD pack if you use HD. To keep HD, delete its DeviceProfiles.ini and the dp.Override line in Engine.ini.
 - Snapdragon and MediaTek phones use different profiles. Open the config files to see which name to use.
 
 [gold]Which one should I pick?[/gold]
